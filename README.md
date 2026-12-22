@@ -96,9 +96,9 @@ Create a production build:
 npm run build
 ```
 
-## 🌐 Deployment
+## 🌐 Live Website
 
-Deployment platform: Vercel (planned).
+[Visit My Portfolio](https://sample-portfolio-six-rouge.vercel.app)
 
 ## 👤 Author
 
